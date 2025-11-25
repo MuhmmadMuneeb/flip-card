@@ -1,0 +1,35 @@
+@import "tailwindcss";
+
+.perspective {
+  perspective: 1000px;
+}
+
+.transform-style-preserve-3d {
+  transform-style: preserve-3d;
+}
+
+.backface-hidden {
+  backface-visibility: hidden;
+}
+
+.rotate-y-180 {
+  transform: rotateY(180deg);
+}
+
+@keyframes dropLine {
+  0% {
+    height: 0;
+    opacity: 0;
+  }
+  50% {
+    opacity: 1;
+  }
+  100% {
+    height: 200px; /* Adjust height */
+    opacity: 1;
+  }
+}
+
+.animate-dropLine {
+  animation: dropLine 1.5s ease-out forwards;
+}
